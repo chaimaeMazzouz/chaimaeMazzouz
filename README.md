@@ -1,30 +1,35 @@
 <p align="center">
-  <img src="Digital Navigators.png" alt="Chaimae Mazzouz - Digital Navigators Banner" width="100%">
+  <img src="./banner.svg" alt="Chaimae Mazzouz — Founder & Software Engineer, Digital Navigators" width="100%">
 </p>
 
-# Hi there, I'm Chaimae 👋
+## Hi, I'm Chaimae 👋
 
-**Founder & Software Engineer | .NET & Blazor Specialist**
+Founder & Software Engineer at **Digital Navigators** in Marrakech. I build production .NET systems end to end — Blazor web apps, .NET MAUI mobile apps, and the microservices, identity and CI behind them.
 
-I am the founder of **Digital Navigators**, specializing in the Microsoft ecosystem. I architect scalable SaaS solutions, secure cloud-native applications, and high-performance web platforms with a focus on clean code and modular architecture.
+### What I work on day to day
 
-### 🛠 Technical Stack
+- **Dispatch Connect / Driv3r** — core developer and reviewer on a ride-dispatch and payments platform for taxi drivers in the Netherlands: the **DC-DASHBOARD** Blazor web app behind a BFF / YARP proxy, the **Driv3r** .NET MAUI app for iOS, iPadOS and Android, and .NET 10 microservices for dispatch, payments, notifications and integrations.
+- **Mobile features that talk to hardware** — Stripe Tap to Pay, NFC reading of driving licences, biometric sign-in, live GPS positions on the map.
+- **Government & third-party integrations** — syncing shifts and rides with the Dutch national taxi registry (CDT), and external APIs through a dedicated integration service.
+- **Code quality at team scale** — shared CI workflows with .NET analyzers, reviewdog, gitleaks and Trivy image scans, and reviewing the team's pull requests every day.
 
-- **Backend:** .NET 10/9, C#, ASP.NET Core, Web API, Microservices
-- **Frontend:** Blazor (WASM/Server), Responsive UI/UX Refactoring
-- **Data & Security:** PostgreSQL (Trigram Search), Keycloak (IAM), BFF Patterns
-- **DevOps:** Azure, Kubernetes (AKS), Docker, CI/CD, Portainer
+### Tech stack
 
-### 🚀 Recent Work & Projects
+| | |
+|---|---|
+| **Languages** | C#, TypeScript / JavaScript, SQL, Dart |
+| **Web** | Blazor (Server, WebAssembly, SSR), ASP.NET Core, Web API, YARP, gRPC |
+| **Mobile** | .NET MAUI (MVVM, CommunityToolkit), Flutter |
+| **Data** | PostgreSQL, Entity Framework Core, SQLite |
+| **Identity & security** | Keycloak (OAuth 2.0 / OIDC, PKCE), BFF pattern, JWT |
+| **Cloud & DevOps** | Azure, Docker, Kubernetes (AKS), GitHub Actions, Sentry |
+| **Messaging** | Firebase push, email and SMS notification services |
 
-- **DC-DASHBOARD:** A modern .NET Blazor Web App utilizing a BFF architecture with YARP proxy and advanced logistics logic.
-- **Accounting SaaS:** Independent initiative for the Moroccan market featuring OCR integration and multi-tenant security.
-- **WILDIQ:** Cross-platform trivia game using Flutter for outdoor enthusiasts to test and enhance their adventure skills.
+### Side projects
 
----
+- **WildIQ** — cross-platform trivia game (Flutter + .NET) for outdoor enthusiasts.
+- **Accounting SaaS** — multi-tenant accounting platform for the Moroccan market with OCR document capture.
 
-### 📫 Connect with me:
+### Connect
 
-- **LinkedIn:** [chaimae-mazzouz](https://www.linkedin.com/in/chaimae-mazzouz-5a4833179/)
-- **Email:** chaimae@digitalnavigators.tech
-- **Location:** Marrakech, Morocco 
+[LinkedIn](https://www.linkedin.com/in/chaimae-mazzouz) · [chaimae@digitalnavigators.tech](mailto:chaimae@digitalnavigators.tech) · Marrakech, Morocco
