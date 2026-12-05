@@ -9,8 +9,6 @@ Founder & Software Engineer at **Digital Navigators** in Marrakech. I build prod
 ### What I work on day to day
 
 - **Dispatch Connect / Driv3r** — core developer and reviewer on a ride-dispatch and payments platform for taxi drivers in the Netherlands: the **DC-DASHBOARD** Blazor web app behind a BFF / YARP proxy, the **Driv3r** .NET MAUI app for iOS, iPadOS and Android, and .NET 10 microservices for dispatch, payments, notifications and integrations.
-- **Mobile features that talk to hardware** — Stripe Tap to Pay, NFC reading of driving licences, biometric sign-in, live GPS positions on the map.
-- **Government & third-party integrations** — syncing shifts and rides with the Dutch national taxi registry (CDT), and external APIs through a dedicated integration service.
 - **Code quality at team scale** — shared CI workflows with .NET analyzers, reviewdog, gitleaks and Trivy image scans, and reviewing the team's pull requests every day.
 
 ### Tech stack
