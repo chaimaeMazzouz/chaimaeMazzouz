@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Chaimae Mazzouz — Founder and Software Engineer, Digital Navigators">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1426"/>
+      <stop offset="1" stop-color="#13284A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1450E0"/>
+      <stop offset="1" stop-color="#4D93FF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#grid)"/>
+
+  <!-- soft glow, right -->
+  <clipPath id="card"><rect width="1280" height="320" rx="18"/></clipPath>
+  <g clip-path="url(#card)">
+    <circle cx="1090" cy="160" r="190" fill="#4D93FF" fill-opacity="0.06"/>
+    <circle cx="1090" cy="160" r="120" fill="#1450E0" fill-opacity="0.10"/>
+  </g>
+
+  <!-- left accent bar -->
+  <rect x="72" y="84" width="6" height="152" rx="3" fill="url(#accent)"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="104" y="132" font-size="54" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">Chaimae Mazzouz</text>
+    <text x="106" y="176" font-size="24" font-weight="600" fill="#9CC4FF">Founder &amp; Software Engineer · Digital Navigators</text>
+    <text x="106" y="222" font-size="19" fill="#CBD5E1">.NET · Blazor · .NET MAUI · Microservices · Keycloak · Azure</text>
+    <text x="106" y="262" font-size="16" fill="#8FA3BF">Marrakech, Morocco  ·  linkedin.com/in/chaimae-mazzouz  ·  chaimae@digitalnavigators.tech</text>
+  </g>
+
+  <!-- Digital Navigators logo -->
+  <g transform="translate(1090 140) scale(2.6) translate(-32 -30)">
+    <path d="M32 5 L50 55 L32 43 L14 55 Z" fill="#F1F4FA"/>
+    <path d="M32 5 L32 43 L14 55 Z" fill="#4D93FF"/>
+  </g>
+  <text x="1090" y="286" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#8FA3BF">DIGITAL NAVIGATORS</text>
+</svg>

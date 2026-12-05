@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Chaimae Mazzouz — Founder & Software Engineer, Digital Navigators" width="100%">
+  <img src="./banner-dn.svg" alt="Chaimae Mazzouz — Founder & Software Engineer, Digital Navigators" width="100%">
 </p>
 
 ## Hi, I'm Chaimae 👋
